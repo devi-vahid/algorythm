@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Java
+*.class
+hs_err_pid*
+replay_pid*
+
+# Go
+*.exe
+*.test
+*.out
+*.prof
+coverage.html
+coverage.txt
+
+# PHP
+.phpunit.cache/
+.phpunit.result.cache
+.php-cs-fixer.cache
+
+# Build directories
+bin/
+build/
+target/
+
+# Temporary and local files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+.env
+.env.local
