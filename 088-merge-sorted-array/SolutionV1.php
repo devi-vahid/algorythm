@@ -13,7 +13,6 @@ class SolutionV1
         }
         $len = $m + $n;
         for ($i = $len - 1; $i >= 0; $i--) {
-            echo "$i, $m, $n \n";
             if ($m >= 1 && $n >= 1) {
                 if ($nums2[$n - 1] > $nums1[$m - 1]) {
                     $nums1[$i] = $nums2[$n - 1];
